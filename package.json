@@ -2,12 +2,17 @@
   "name": "agent-playground-openinspect",
   "version": "0.0.1",
   "private": true,
+  "type": "module",
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
-    "test": "echo \"no tests yet\" && exit 0"
+    "test": "vitest"
   },
   "dependencies": {
     "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "supertest": "^7.2.2",
+    "vitest": "^4.1.6"
   }
 }
